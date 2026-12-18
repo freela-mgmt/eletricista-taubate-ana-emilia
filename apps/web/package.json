@@ -1,0 +1,20 @@
+{
+  "name": "@eletricista/web",
+  "private": true,
+  "scripts": {
+    "build": "next build --webpack"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "gsap": "^3.13.0",
+    "@fontsource/poppins": "^5",
+    "@fontsource-variable/open-sans": "^5"
+  },
+  "devDependencies": {
+    "postcss": "^8",
+    "autoprefixer": "^10",
+    "tailwindcss": "3.4.19"
+  }
+}
